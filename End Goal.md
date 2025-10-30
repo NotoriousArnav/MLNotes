@@ -1,0 +1,2 @@
+- To make a LLM with Tiny Recursive Model Architecture
+- Specifically for Indian Languages
